@@ -1,0 +1,14 @@
+{
+  "owner_name": "Owner",
+  "assistant_name": "JARVIS",
+  "voice": "Charon",
+  "mode": "screener",
+  "vb_cable_input": "CABLE Input",
+  "vb_cable_output": "CABLE Output",
+  "screening_rules": "Transfer urgent calls, family, or work emergencies to the owner. For spam, sales, or non-urgent calls, take a short message and hang up politely.",
+  "vip_contacts": [
+    "+91XXXXXXXXXX"
+  ],
+  "auto_answer": false,
+  "require_tier2_confirmation": true
+}

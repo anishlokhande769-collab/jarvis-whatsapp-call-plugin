@@ -1,0 +1,30 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+config.json
+*token*.json
+*secret*.json
+
+# Local data, DBs, and logs
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+*.jsonl
+data/
+logs/
+
+# Python cache and virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
